@@ -920,3 +920,155 @@ transform:translate(-50%,-50%) scale(1.08);
 
 }
 }
+/* ===== Quote Section ===== */
+
+.quote-section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.quote-section h1{
+    font-size:clamp(70px,10vw,150px);
+    font-weight:900;
+    color:#ffffff;
+    line-height:0.9;
+    text-transform:uppercase;
+    letter-spacing:6px;
+    text-shadow:
+        0 0 10px #00ff99,
+        0 0 25px #00ff99,
+        0 0 50px #00ff99;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+        0 0 10px #00ff99,
+        0 0 20px #00ff99;
+    }
+    to{
+        text-shadow:
+        0 0 20px #00ff99,
+        0 0 40px #00ff99,
+        0 0 80px #00ff99;
+    }
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.quote-section h1{
+    font-size:55px;
+    letter-spacing:3px;
+}
+
+}
+.quote-title span{
+    display:inline-block;
+    opacity:0;
+    transform:translateY(80px);
+    transition:all .45s ease;
+}
+
+.quote-title span.show{
+    opacity:1;
+    transform:translateY(0);
+}
+/* ===== Cinematic Quote Intro ===== */
+
+#quote-intro{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:999999;
+}
+
+#quote-line1,
+#quote-line2,
+#quote-line3{
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:6px;
+    color:#fff;
+    text-align:center;
+}
+
+#quote-line1{
+    font-size:70px;
+}
+
+#quote-line2{
+    font-size:70px;
+    margin-top:10px;
+}
+
+#quote-line3{
+    font-size:120px;
+    color:#00ff99;
+    text-shadow:
+        0 0 20px #00ff99,
+        0 0 40px #00ff99,
+        0 0 80px #00ff99;
+    margin-top:20px;
+    transform:scale(.6);
+    opacity:0;
+    transition:all .5s ease;
+}
+
+#quote-line3.show{
+    transform:scale(1);
+    opacity:1;
+}
+
+@media(max-width:768px){
+
+#quote-line1,
+#quote-line2{
+    font-size:40px;
+}
+
+#quote-line3{
+    font-size:65px;
+}
+
+}
+.quote-section{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.quote-title{
+    font-size:70px;
+    font-weight:700;
+    text-transform:uppercase;
+    color:#00ff99;
+    text-shadow:
+        0 0 10px #00ff99,
+        0 0 20px #00ff99,
+        0 0 40px #00ff99;
+    letter-spacing:6px;
+    line-height:1.3;
+}
+
+@media(max-width:768px){
+
+.quote-title{
+    font-size:36px;
+    letter-spacing:3px;
+}
+
+}
