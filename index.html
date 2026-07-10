@@ -23,7 +23,27 @@
 </head>
 
 <body>
+<div id="welcome-screen">
 
+    <div class="welcome-box">
+
+        <h1>SIFAT</h1>
+
+        <p>PREMIUM PORTFOLIO</p>
+
+        <h3>Choose Your Experience</h3>
+
+        <button id="musicEnter">
+            🔊 ENTER WITH MUSIC
+        </button>
+
+        <button id="silentEnter">
+            🔇 ENTER WITHOUT MUSIC
+        </button>
+
+    </div>
+
+</div>
 <div id="boot-screen">
 
     <div id="boot-text"></div>
@@ -142,12 +162,17 @@ Email
 <p>> CONTENT WILL BE AVAILABLE SOON...</p>
 
 </section>
-<script src="script.js"></script>
+
 <div id="flash"></div>
 
 <div id="system-message">
     ACCESS GRANTED
 </div>
+<audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
 
 </body>
 </html>

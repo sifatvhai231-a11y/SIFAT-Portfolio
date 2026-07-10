@@ -155,21 +155,7 @@ canvas.height=window.innerHeight;
 });
 
 
-window.onload=()=>{
 
-setTimeout(()=>{
-
-document.getElementById("loader").style.opacity="0";
-
-setTimeout(()=>{
-
-document.getElementById("loader").style.display="none";
-
-},1000);
-
-},1800);
-
-};
 function updateClock() {
 
     const now = new Date();
@@ -331,7 +317,7 @@ document.getElementById("boot-screen").style.display="none";
 
 }
 
-bootSequence();
+// bootSequence();
 /*=========================
   Cyber Effects
 =========================*/
@@ -391,4 +377,27 @@ showSystemMessage();
 }
 
 },12000);
+const welcome = document.getElementById("welcome-screen");
+const boot = document.getElementById("boot-screen");
+const music = document.getElementById("bgMusic");
+
+document.getElementById("musicEnter").onclick = () => {
+
+    music.play();
+
+    welcome.style.display = "none";
+    boot.style.display = "flex";
+
+    bootSequence();
+
+};
+
+document.getElementById("silentEnter").onclick = () => {
+
+    welcome.style.display = "none";
+    boot.style.display = "flex";
+
+    bootSequence();
+
+};
 
